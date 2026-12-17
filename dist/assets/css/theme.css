@@ -1,0 +1,148 @@
+/* V16: graphite, near-black and lime editorial accents */
+:root {
+  --graphite:#252a29;
+  --charcoal:#343d39;
+  --nearblack:#111a16;
+  --lime-highlight:#c8f179;
+  --lime-soft:#e5f7bd;
+  --smoke:#e5e8e3
+}
+body {
+  color:#202a25;
+  background:#f5f7f1
+}
+.workspace-shell {
+  background:linear-gradient(128deg,#e3eee0 0%,#f7f9f2 33%,#dcebe2 67%,#e9e9e3 100%)
+}
+.workspace-shell>.hero {
+  background:radial-gradient(circle at 80% 14%,#c7f38b88,transparent 35%),radial-gradient(circle at 14% 90%,#c5d6cf88,transparent 40%),linear-gradient(120deg,#f6f8f2,#e2eee3 62%,#e6e8e4)!important
+}
+.hero h1,.workspace-intro h2 {
+  color:#141c18!important
+}
+.hero h1 span,.workspace-intro h2 em {
+  color:#3b8152!important
+}
+.hero-board {
+  border:2px solid #5d7e68!important;
+  box-shadow:18px 24px 0 #2d393117,0 32px 80px #192b2427!important
+}
+.workspace-navigation {
+  background:linear-gradient(125deg,#e3f0df,#e8ebe6 55%,#d4e7d9)
+}
+.workspace-tab {
+  border:1px solid #9aaea1;
+  background:linear-gradient(125deg,#f9faf6,#e9eee8);
+  color:#202c25;
+  box-shadow:0 8px 24px #182b1a12
+}
+.workspace-tab span {
+  background:#d6eaa9;
+  color:#1d3d2a
+}
+.workspace-tab.active {
+  background:linear-gradient(115deg,#1b231f,#414b43)!important;
+  border-color:#171d19!important;
+  color:#fff!important;
+  box-shadow:0 12px 28px #111a1635!important
+}
+.workspace-tab.active span {
+  background:#c8f179!important;
+  color:#152519!important
+}
+.workspace-benefits>div {
+  border:1px solid #b3c5b5;
+  box-shadow:0 14px 30px #152a2010
+}
+.workspace-benefits>div:nth-child(1) {
+  background:linear-gradient(140deg,#eff8df,#d8e9c9)
+}
+.workspace-benefits>div:nth-child(2) {
+  background:linear-gradient(140deg,#e2ece7,#d1ded8)
+}
+.workspace-benefits>div:nth-child(3) {
+  background:linear-gradient(140deg,#e9eae5,#d9dfd7)
+}
+.workspace-benefits>div:nth-child(3) span {
+  color:#414d45
+}
+.workspace-benefits strong {
+  color:#19231d
+}
+.workspace-panel#problem {
+  background:linear-gradient(140deg,#f3f5ed,#e2eee1 56%,#e1e4df)!important
+}
+.workspace-panel#demo {
+  background:linear-gradient(125deg,#e2eee1,#f7f8f3 48%,#d9e5dd)!important
+}
+.workspace-panel#how {
+  background:linear-gradient(120deg,#eff3e8,#dcebe2 58%,#e4e6df)!important
+}
+.workspace-panel .step:nth-child(1) {
+  background:#e5f4c6!important
+}
+.workspace-panel .step:nth-child(2) {
+  background:#d5e4d8!important
+}
+.workspace-panel .step:nth-child(3) {
+  background:#e1e4df!important
+}
+.workspace-panel .step {
+  border-color:#aebfaf!important
+}
+.cash-pulse-zone {
+  background:radial-gradient(circle at 92% 10%,#42634b,transparent 45%),linear-gradient(115deg,#161d19,#2c3930 70%,#314c39)!important
+}
+.cash-pulse-panel {
+  background:#ffffff12;
+  border-color:#b4d49b55
+}
+.cash-pulse-graph .line {
+  stroke:#c8f179!important;
+  stroke-width:5.5!important
+}
+.cash-pulse-action,.page-cta {
+  background:linear-gradient(115deg,#c9f18b,#dceabf 62%,#d4e4d7)!important
+}
+.page-cta a,.workspace-cta {
+  background:#242e28!important;
+  color:#fff!important
+}
+.page-cta a:hover,.workspace-cta:hover {
+  background:#3c4c41!important
+}
+.workspace-panel#how>.merged-offer {
+  background:linear-gradient(135deg,#e1e9df,#edf4df 45%,#d4e1d7)!important
+}
+.offer-card:last-child {
+  background:linear-gradient(135deg,#242d27,#3e4c40)!important
+}
+.offer-card:first-child {
+  background:linear-gradient(135deg,#e2f2c9,#f2f6e8)!important
+}
+.workspace-shell .button:not(.outline) {
+  background:#c8f179!important;
+  color:#1a251b!important
+}
+.workspace-shell .button.outline {
+  border-color:#536a58!important;
+  color:#243d2a!important
+}
+.workspace-panel .section-divider {
+  color:#283d2e
+}
+.workspace-panel .section-divider:after {
+  background:linear-gradient(90deg,#9dd46a,#3d4c42,#dce6d8)
+}
+/* Keep the final signup section's structure and content intact; subtle accents only */
+#get {
+  background:linear-gradient(135deg,#e5eee3,#f7f8f4 60%,#dfe9df)!important
+}
+#get h2 {
+  color:#18251d!important
+}
+@media (prefers-reduced-motion:reduce) {
+  .workspace-tab {
+    transition:none
+  }
+}

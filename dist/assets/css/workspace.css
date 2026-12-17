@@ -1,0 +1,194 @@
+.workspace-shell {
+  background:linear-gradient(135deg,#e3f5e2 0%,#f8f9ef 36%,#dff0e7 75%,#fff0d9 100%);
+  overflow:hidden
+}
+.workspace-shell>.hero {
+  background:radial-gradient(circle at 75% 10%,#a7e5b4 0%,transparent 38%),linear-gradient(115deg,#eff9e7,#e4f3e8 55%,#fff0d7)!important
+}
+.workspace-navigation {
+  padding:32px 0 0;
+  background:linear-gradient(115deg,#d9efdb,#f7faf1 45%,#ffe6c8)
+}
+.workspace-intro {
+  display:flex;
+  justify-content:space-between;
+  gap:25px;
+  align-items:end
+}
+.workspace-eyebrow {
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:.14em;
+  color:#317951
+}
+.workspace-intro h2 {
+  font-size:clamp(38px,5vw,66px);
+  letter-spacing:-.06em;
+  line-height:1.03;
+  margin:9px 0;
+  color:#193b29
+}
+.workspace-intro h2 em {
+  font-style:normal;
+  color:#3b9b63
+}
+.workspace-intro p {
+  max-width:720px;
+  font-size:16px;
+  line-height:1.65;
+  color:#496552
+}
+.workspace-cta {
+  background:#1c4c33;
+  color:white;
+  text-decoration:none;
+  padding:16px 20px;
+  border-radius:14px;
+  font-weight:800;
+  white-space:nowrap;
+  margin-bottom:10px
+}
+.workspace-tabs {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  margin-top:26px;
+  padding-bottom:20px
+}
+.workspace-tab {
+  cursor:pointer;
+  border:1px solid #bdd8c3;
+  background:#ffffffd9;
+  border-radius:18px;
+  padding:20px 15px;
+  font-size:16px;
+  font-weight:850;
+  color:#244b32;
+  text-align:left;
+  box-shadow:0 8px 25px #22563a0d;
+  transition:.2s
+}
+.workspace-tab span {
+  display:inline-flex;
+  background:#d7edcd;
+  color:#2a6b46;
+  border-radius:9px;
+  padding:8px;
+  margin-right:9px
+}
+.workspace-tab:hover {
+  transform:translateY(-3px);
+  border-color:#4eab70
+}
+.workspace-tab.active {
+  background:linear-gradient(115deg,#20523a,#387e53);
+  color:white;
+  box-shadow:0 14px 30px #21523935
+}
+.workspace-tab.active span {
+  background:#c3ee91;
+  color:#22442d
+}
+.workspace-benefits {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  padding-top:24px;
+  padding-bottom:10px
+}
+.workspace-benefits>div {
+  padding:22px;
+  border-radius:19px;
+  background:#ffffffbf;
+  border:1px solid #c5e0c8
+}
+.workspace-benefits>div:nth-child(2) {
+  background:#e0f4d5
+}
+.workspace-benefits>div:nth-child(3) {
+  background:#ffecd7
+}
+.workspace-benefits span {
+  display:block;
+  color:#39865a;
+  font-size:11px;
+  font-weight:900;
+  letter-spacing:.08em
+}
+.workspace-benefits strong {
+  display:block;
+  color:#1c3c29;
+  font-size:19px;
+  line-height:1.25;
+  margin:11px 0
+}
+.workspace-benefits p {
+  font-size:13px;
+  color:#526856;
+  line-height:1.6;
+  margin:0
+}
+.workspace-panel[hidden] {
+  display:none!important
+}
+.workspace-panel {
+  padding-top:0!important;
+  padding-bottom:40px!important
+}
+.workspace-panel .section {
+  padding-top:42px;
+  padding-bottom:42px
+}
+.workspace-panel .section-intro h2,.workspace-panel h2 {
+  line-height:1.08
+}
+.workspace-panel .insight-module {
+  margin-top:26px;
+  margin-bottom:26px
+}
+.workspace-panel#demo>.cash-pulse-zone {
+  margin-top:24px
+}
+.workspace-panel#how>.merged-offer {
+  margin-top:24px;
+  padding-top:34px
+}
+.workspace-panel .page-cta {
+  margin-top:16px
+}
+.workspace-panel#problem {
+  background:linear-gradient(135deg,#f9f5e9,#e5f4e5)!important
+}
+.workspace-panel#demo {
+  background:linear-gradient(130deg,#e6f4e4,#f6faf4 40%,#e4f0ed)!important
+}
+.workspace-panel#how {
+  background:linear-gradient(130deg,#f8f8ee,#e4f2e5 55%,#fff0df)!important
+}
+#workspace .hero h1 {
+  font-size:clamp(60px,7.4vw,112px)!important
+}
+@media(max-width:760px) {
+  .workspace-intro {
+    display:block
+  }
+  .workspace-cta {
+    display:inline-block;
+    margin-top:12px
+  }
+  .workspace-tabs,.workspace-benefits {
+    grid-template-columns:1fr
+  }
+  .workspace-tab {
+    padding:14px
+  }
+  .workspace-benefits {
+    gap:8px
+  }
+  .workspace-benefits>div {
+    padding:15px
+  }
+  .workspace-panel {
+    padding-bottom:18px!important
+  }
+}
